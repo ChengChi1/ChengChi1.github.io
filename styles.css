@@ -1600,8 +1600,9 @@ html:has(.figure-viewer[open]) {
 }
 
 .figure-viewer__canvas.is-zoomed img {
-  width: 200%;
-  height: 200%;
+  min-width: 100%;
+  min-height: 100%;
+  padding: 0;
 }
 
 .paper-schematic__svg,

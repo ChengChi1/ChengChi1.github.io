@@ -324,7 +324,7 @@ function initializeResearchIslands() {
 initializeResearchIslands();
 
 const publicationItems = document.querySelectorAll(".theme-papers .archive__item");
-const paperFigureAssetVersion = "restored-20260811";
+const paperFigureAssetVersion = "20261226";
 const paperFigureSources = Array.from(
   { length: 48 },
   (_, index) =>
@@ -808,16 +808,41 @@ function enhancePublicationEntry(item, index) {
   }
 }
 
+// These papers currently have only a thumbnail in the archive.
+const thumbnailOnly = new Set([11, 36]);
+
 const viewer = document.querySelector(".figure-viewer");
 const viewerImage = viewer.querySelector("img");
 const viewerCanvas = viewer.querySelector(".figure-viewer__canvas");
 const zoomButton = viewer.querySelector("[data-zoom]");
 
+function sizeZoomedFigure() {
+  if (!viewerCanvas.classList.contains("is-zoomed") || !viewerImage.naturalWidth) return;
+
+  const { naturalWidth, naturalHeight } = viewerImage;
+  const fit = Math.min(viewerCanvas.clientWidth / naturalWidth, viewerCanvas.clientHeight / naturalHeight);
+  // On small screens, let readers pan the original at its native resolution.
+  const scale = Math.max(1, fit * 2);
+  viewerImage.style.width = `${Math.ceil(naturalWidth * scale)}px`;
+  viewerImage.style.height = `${Math.ceil(naturalHeight * scale)}px`;
+  viewerCanvas.scrollLeft = (viewerCanvas.scrollWidth - viewerCanvas.clientWidth) / 2;
+  viewerCanvas.scrollTop = (viewerCanvas.scrollHeight - viewerCanvas.clientHeight) / 2;
+}
+
+viewerImage.addEventListener("load", sizeZoomedFigure);
+viewerImage.addEventListener("error", () => {
+  if (viewerImage.src !== viewerImage.dataset.preview) viewerImage.src = viewerImage.dataset.preview;
+});
+
 function setFigureZoom(zoomed) {
   viewerCanvas.classList.toggle("is-zoomed", zoomed);
   zoomButton.textContent = zoomed ? "Fit" : "Zoom in";
-  viewerCanvas.scrollLeft = (viewerCanvas.scrollWidth - viewerCanvas.clientWidth) / 2;
-  viewerCanvas.scrollTop = (viewerCanvas.scrollHeight - viewerCanvas.clientHeight) / 2;
+  if (zoomed) {
+    sizeZoomedFigure();
+  } else {
+    viewerImage.style.removeProperty("width");
+    viewerImage.style.removeProperty("height");
+  }
 }
 
 zoomButton.addEventListener("click", () => {
@@ -856,7 +881,11 @@ function makePaperSchematic(item, index) {
     figure.setAttribute("aria-haspopup", "dialog");
     figure.addEventListener("click", () => {
       viewer.querySelector("#figure-title").textContent = title;
-      viewerImage.src = image.src;
+      viewerImage.dataset.preview = image.src;
+      const number = publicationIndex + 1;
+      viewerImage.src = thumbnailOnly.has(number)
+        ? image.src
+        : `assets/paper-figures/full/paper-${String(number).padStart(2, "0")}.webp`;
       viewerImage.alt = image.alt;
       viewer.showModal();
       setFigureZoom(false);

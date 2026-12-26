@@ -2,297 +2,377 @@
   {
     "index": 1,
     "file": "assets/paper-figures/paper-01.jpg",
-    "source": "/Users/chic/Desktop/flame_thicken/channel_flame_Chi.jpg",
+    "source": "https://doi.org/10.1017/jfm.2026.11189",
     "label": "Turbulent flame-wall interaction",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-01.webp",
+    "fullSource": "https://doi.org/10.1017/jfm.2026.11189"
   },
   {
     "index": 2,
     "file": "assets/paper-figures/paper-02.jpg",
-    "source": "/Users/chic/Desktop/PROCI25/aspacc2025/PROCI_ChongpengChen_FWI/3-PCI2025_FWI/Fig_hrrZv_mean.pdf",
+    "source": "https://doi.org/10.1016/j.proci.2025.105935",
     "label": "Flame marker during flame-wall interaction",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-02.webp",
+    "fullSource": "https://doi.org/10.1016/j.proci.2025.105935"
   },
   {
     "index": 3,
     "file": "assets/paper-figures/paper-03.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-a6bdd31b-eaf8-479f-9f9d-a79ad85a5603.png",
+    "source": "https://doi.org/10.1007/s11630-025-2106-5",
     "label": "Stagnation-wall flame / NO emission",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-03.webp",
+    "fullSource": "https://doi.org/10.1007/s11630-025-2106-5"
   },
   {
     "index": 4,
     "file": "assets/paper-figures/paper-04.jpg",
-    "source": "/Users/chic/Desktop/PROCI24/CNF_emission/revision/fig/Picture2.png",
+    "source": "https://doi.org/10.1016/j.combustflame.2024.113723",
     "label": "Emission in turbulent boundary-layer FWI",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-04.webp",
+    "fullSource": "https://doi.org/10.1016/j.combustflame.2024.113723"
   },
   {
     "index": 5,
     "file": "assets/paper-figures/paper-05.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-23c7e3bd-9e0e-423e-9e6e-0f2b712738e7.png",
+    "source": "https://doi.org/10.1016/j.proci.2024.105276",
     "label": "Differential diffusion in head-on quenching",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-05.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748924000865-gr2_lrg.jpg"
   },
   {
     "index": 6,
     "file": "assets/paper-figures/paper-06.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-716f0d24-f258-4210-b6ca-5c1fc630324e.png",
+    "source": "https://doi.org/10.1007/s10494-023-00489-0",
     "label": "Laminar head-on quenching",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-06.webp",
+    "fullSource": "https://doi.org/10.1007/s10494-023-00489-0"
   },
   {
     "index": 7,
     "file": "assets/paper-figures/paper-07.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-0fcd96c8-3033-4c8c-9da6-7bf123125ae2.png",
+    "source": "https://doi.org/10.1063/5.0155831",
     "label": "Polypropylene gasification in supercritical water",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-07.webp",
+    "fullSource": "https://doi.org/10.1063/5.0155831"
   },
   {
     "index": 8,
     "file": "assets/paper-figures/paper-08.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-760dd550-35a6-43d5-95e2-afef09422a46.png",
+    "source": "https://doi.org/10.1016/j.fuel.2022.125474",
     "label": "Single coal particle gasification",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-08.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0016236122023079-gr1_lrg.jpg"
   },
   {
     "index": 9,
     "file": "assets/paper-figures/paper-09.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-52862404-cdb0-4fae-a6c8-fa982f5df49e.png",
+    "source": "https://doi.org/10.1063/5.0122481",
     "label": "Interphase transfer in coal gasification",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-09.webp",
+    "fullSource": "https://doi.org/10.1063/5.0122481"
   },
   {
     "index": 10,
     "file": "assets/paper-figures/paper-10.jpg",
-    "source": "/Users/chic/Desktop/scwg/memory/Particuology/graphic_abstract.png",
+    "source": "https://doi.org/10.1016/j.partic.2025.05.021",
     "label": "Generalized memory effect",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-10.webp",
+    "fullSource": "https://doi.org/10.1016/j.partic.2025.05.021"
   },
   {
     "index": 11,
     "file": "assets/paper-figures/paper-11.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-9ef3bafb-e1f2-4ce8-bc4d-a741df1087c5.png",
+    "source": "https://doi.org/10.1002/pamm.70007",
     "label": "Bluff-body stabilized turbulent premixed flame",
     "status": "ok"
   },
   {
     "index": 12,
     "file": "assets/paper-figures/paper-12.jpg",
-    "source": "/Users/chic/Desktop/react_channel/EJMFB/vortex.png",
+    "source": "https://doi.org/10.1016/j.euromechflu.2023.05.008",
     "label": "Turbulent flame and VLSM interaction",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-12.webp",
+    "fullSource": "https://doi.org/10.1016/j.euromechflu.2023.05.008"
   },
   {
     "index": 13,
     "file": "assets/paper-figures/paper-13.jpg",
-    "source": "/Users/chic/Desktop/channel/Picture1.png",
+    "source": "https://doi.org/10.1103/physrevfluids.7.084603",
     "label": "mPOD identification of VLSM",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-13.webp",
+    "fullSource": "https://doi.org/10.1103/physrevfluids.7.084603"
   },
   {
     "index": 14,
     "file": "assets/paper-figures/paper-14.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-536ba386-ec35-4370-bc7c-710726f6e608.png",
+    "source": "https://doi.org/10.1021/acs.energyfuels.1c01073",
     "label": "Reacting jet in crossflow",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-14.webp",
+    "fullSource": "https://doi.org/10.1021/acs.energyfuels.1c01073"
   },
   {
     "index": 15,
     "file": "assets/paper-figures/paper-15.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-e17a935d-4863-4697-bf6f-e51f077bf318.png",
+    "source": "https://doi.org/10.1016/j.proci.2025.105907",
     "label": "Reactivity stratified ammonia combustion",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-15.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S154074892500121X-gr1_lrg.jpg"
   },
   {
     "index": 16,
     "file": "assets/paper-figures/paper-16.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-265fa8a9-a817-4fb4-b3bd-aa762b6e811d.png",
+    "source": "https://doi.org/10.1016/j.proci.2024.105381",
     "label": "Reactivity stratification with hydrogen addition",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-16.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748924001895-gr8_lrg.jpg"
   },
   {
     "index": 17,
     "file": "assets/paper-figures/paper-17.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-3bfbff4c-d5ef-430e-b0e7-cca0c486c756.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0016236123010001-gr1_lrg.jpg",
     "label": "Prechamber stratified NH3/air combustion",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-17.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0016236123010001-gr1_lrg.jpg"
   },
   {
     "index": 18,
     "file": "assets/paper-figures/paper-18.jpg",
-    "source": "/Users/chic/Desktop/PROCI22/NH3_proci/fig/setup.png",
+    "source": "https://doi.org/10.1016/j.proci.2022.08.074",
     "label": "Molecular diffusion modeling in NH3/H2/air flames",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-18.webp",
+    "fullSource": "https://doi.org/10.1016/j.proci.2022.08.074"
   },
   {
     "index": 19,
     "file": "assets/paper-figures/paper-19.jpg",
-    "source": "/Users/chic/Desktop/lowP/2025_Local_extinction/fig/Picture11.png",
+    "source": "https://doi.org/10.1016/j.combustflame.2025.114580",
     "label": "Local extinction under sub-atmospheric pressure",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-19.webp",
+    "fullSource": "https://doi.org/10.1016/j.combustflame.2025.114580"
   },
   {
     "index": 20,
     "file": "assets/paper-figures/paper-20.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-7401375b-a1e2-44f1-ad22-1207ab97fee1.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748926000763-gr2_lrg.jpg",
     "label": "Ultra-lean diffusion-controlled 2D hydrogen flame",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-20.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748926000763-gr2_lrg.jpg"
   },
   {
     "index": 21,
     "file": "assets/paper-figures/paper-21.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-d90d3b82-91e8-414f-8a70-9b3db4874f73.png",
+    "source": "https://doi.org/10.1016/j.proci.2024.105749",
     "label": "Cryogenic-temperature turbulent premixed hydrogen flame",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-21.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748924005571-gr1_lrg.jpg"
   },
   {
     "index": 22,
     "file": "assets/paper-figures/paper-22.jpg",
-    "source": "/Users/chic/Desktop/PROCI24/PROCI-D-23-01352.pdf",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218024004681-gr4_lrg.jpg",
     "label": "Turbulent premixed cool flames",
     "status": "ok-page-crop",
-    "source_page": 8
+    "source_page": 8,
+    "full": "assets/paper-figures/full/paper-22.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218024004681-gr4_lrg.jpg"
   },
   {
     "index": 23,
     "file": "assets/paper-figures/paper-23.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-3ed6f548-32b5-4711-bece-fedff2c0b5d3.png",
+    "source": "https://doi.org/10.1063/5.0244208",
     "label": "Temperature effect on turbulent burning velocity",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-23.webp",
+    "fullSource": "https://doi.org/10.1063/5.0244208"
   },
   {
     "index": 24,
     "file": "assets/paper-figures/paper-24.jpg",
-    "source": "/Users/chic/Desktop/PROCI_chamber/fig/3d2.png",
+    "source": "https://doi.org/10.1007/s10494-021-00292-9",
     "label": "Transient ignition by pre-chamber hot jet",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-24.webp",
+    "fullSource": "https://doi.org/10.1007/s10494-021-00292-9"
   },
   {
     "index": 25,
     "file": "assets/paper-figures/paper-25.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-fceb69cd-2061-4b10-aa72-5e30530a18bb.png",
+    "source": "https://doi.org/10.1007/s10494-017-9883-1",
     "label": "Hotspot-induced ignition",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-25.webp",
+    "fullSource": "https://doi.org/10.1007/s10494-017-9883-1"
   },
   {
     "index": 26,
     "file": "assets/paper-figures/paper-26.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-849bfa46-dad2-4147-9670-f08459154c62.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0196890425011793-gr2_lrg.jpg",
     "label": "Chemical reaction neural networks for cellulose pyrolysis",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-26.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0196890425011793-gr2_lrg.jpg"
   },
   {
     "index": 27,
     "file": "assets/paper-figures/paper-27.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-b748b0c4-5808-420e-975f-59d74baeb46f.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S2666352X25000585-gr4_lrg.jpg",
     "label": "Reduced kinetic mechanism for ammonia/hydrogen",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-27.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S2666352X25000585-gr4_lrg.jpg"
   },
   {
     "index": 28,
     "file": "assets/paper-figures/paper-28.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-7a78ea39-6aab-4ff1-85c5-27ea3e344814.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218023003735-gr1_lrg.jpg",
     "label": "Reduced kinetic model for ammonia/DME flames",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-28.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218023003735-gr1_lrg.jpg"
   },
   {
     "index": 29,
     "file": "assets/paper-figures/paper-29.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-8987fde1-2569-48e1-b836-affe4cee3f72.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0016236122023419-gr2_lrg.jpg",
     "label": "Physics-informed heat-release marker discovery",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-29.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0016236122023419-gr2_lrg.jpg"
   },
   {
     "index": 30,
     "file": "assets/paper-figures/paper-30.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-07851238-4285-4917-89ed-7bad00e808ac.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218022003406-gr1_lrg.jpg",
     "label": "Flamelet manifold neural networks",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-30.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218022003406-gr1_lrg.jpg"
   },
   {
     "index": 31,
     "file": "assets/paper-figures/paper-31.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-833e4c6c-fbcc-403f-8be1-dc1a35d4ca2f.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218020305939-gr1_lrg.jpg",
     "label": "On-the-fly ANN for chemical kinetics",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-31.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218020305939-gr1_lrg.jpg"
   },
   {
     "index": 32,
     "file": "assets/paper-figures/paper-32.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-a39b8d4b-0be8-4215-85d7-c8e4395a261a.png",
+    "source": "https://doi.org/10.1016/j.proci.2018.07.095",
     "label": "Optimal HRR marker in methane flames",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-32.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1540748918305133-gr1_lrg.jpg"
   },
   {
     "index": 33,
     "file": "assets/paper-figures/paper-33.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-f3ee919a-e3bc-4d1c-8cf1-7be116a0f546.png",
+    "source": "https://doi.org/10.1007/s10494-016-9799-1",
     "label": "Optimal chemical markers in syngas flames",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-33.webp",
+    "fullSource": "https://doi.org/10.1007/s10494-016-9799-1"
   },
   {
     "index": 34,
     "file": "assets/paper-figures/paper-34.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-652cead6-a8a0-44c2-861f-26039ad7bea5.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999125006813-gr24_lrg.jpg",
     "label": "Ghost-cell IBM with conjugate heat transfer",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-34.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999125006813-gr24_lrg.jpg"
   },
   {
     "index": 35,
     "file": "assets/paper-figures/paper-35.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-f8a378cd-1bc8-4b57-9d9e-39e13a9021c3.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999124004522-gr022_lrg.jpg",
     "label": "Monolithic multiscale porous-media simulation",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-35.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999124004522-gr022_lrg.jpg"
   },
   {
     "index": 36,
     "file": "assets/paper-figures/paper-36.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-c90b3ccf-fd05-4742-8bf9-de7fbe484937.png",
+    "source": "https://doi.org/10.1063/5.0213679",
     "label": "One-domain pore-resolved multiphase flow",
     "status": "ok"
   },
   {
     "index": 37,
     "file": "assets/paper-figures/paper-37.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-e9cd6d4d-ad98-4fa7-bd2c-593efa3bd87f.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0045793023000440-gr2_lrg.jpg",
     "label": "Patient-specific larynx airflow DNS",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-37.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0045793023000440-gr2_lrg.jpg"
   },
   {
     "index": 38,
     "file": "assets/paper-figures/paper-38.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-d2b92a52-8801-4e1a-aa0b-e53eeb2348ea.png",
+    "source": "https://doi.org/10.2312/vmv.20231242",
     "label": "Autonomous particles for flow-map sampling",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-38.webp",
+    "fullSource": "https://doi.org/10.2312/vmv.20231242"
   },
   {
     "index": 39,
     "file": "assets/paper-figures/paper-39.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-86a4c04f-5e98-46bb-b036-3ea587ac2b4c.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999122005095-gr018_lrg.jpg",
     "label": "Low-Mach reacting-flow ghost-cell IBM",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-39.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999122005095-gr018_lrg.jpg"
   },
   {
     "index": 40,
     "file": "assets/paper-figures/paper-40.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-c2935c07-a524-499f-8953-1cc9321be6a7.png",
+    "source": "https://doi.org/10.1007/s10494-020-00183-5",
     "label": "Turbulent spray combustion in SpraySyn burner",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-40.webp",
+    "fullSource": "https://doi.org/10.1007/s10494-020-00183-5"
   },
   {
     "index": 41,
     "file": "assets/paper-figures/paper-41.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-b008a955-13e3-43a6-bcad-0ee2b85b44d5.png",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999119308277-gr018_lrg.jpg",
     "label": "Directional ghost-cell IBM for incompressible flows",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-41.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0021999119308277-gr018_lrg.jpg"
   },
   {
     "index": 42,
     "file": "assets/paper-figures/paper-42.jpg",
-    "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-cd0a1298-ea16-4dba-b890-08e8ab2bbd32.png",
+    "source": "https://doi.org/10.1002/fld.4262",
     "label": "Improved ghost-cell IBM for compressible flows",
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-42.webp",
+    "fullSource": "https://doi.org/10.1002/fld.4262"
   },
   {
     "index": 43,
@@ -300,7 +380,9 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0360319926054868-gr3.jpg",
     "label": "Lean hydrogen flame propagation",
     "figure": 3,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-43.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0360319926054868-gr3_lrg.jpg"
   },
   {
     "index": 44,
@@ -308,7 +390,9 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026006838-gr4.jpg",
     "label": "Flame stretching and distortion",
     "figure": 4,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-44.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026006838-gr4_lrg.jpg"
   },
   {
     "index": 45,
@@ -316,7 +400,9 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S154074892600773X-gr3.jpg",
     "label": "Preferential diffusion in turbulent premixed combustion",
     "figure": 3,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-45.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S154074892600773X-gr3_lrg.jpg"
   },
   {
     "index": 46,
@@ -324,7 +410,9 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026005675-gr12.jpg",
     "label": "Forced ignition of premixed cool flames",
     "figure": 12,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-46.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026005675-gr12_lrg.jpg"
   },
   {
     "index": 47,
@@ -332,7 +420,9 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1000936126001652-gr1.jpg",
     "label": "Autoignition in homogeneous isotropic turbulence",
     "figure": 1,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-47.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1000936126001652-gr1_lrg.jpg"
   },
   {
     "index": 48,
@@ -340,6 +430,8 @@
     "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1674200126003147-gr11.jpg",
     "label": "Cellulose pyrolysis and two-particle interactions",
     "figure": 11,
-    "status": "ok"
+    "status": "ok",
+    "full": "assets/paper-figures/full/paper-48.webp",
+    "fullSource": "https://ars.els-cdn.com/content/image/1-s2.0-S1674200126003147-gr11_lrg.jpg"
   }
 ]
