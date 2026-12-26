@@ -81,8 +81,8 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=66" />
-    <script src="script.js?v=71" defer></script>
+    <link rel="stylesheet" href="styles.css?v=67" />
+    <script src="script.js?v=72" defer></script>
   </head>
   <body>
     <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -1082,5 +1082,18 @@
       <p>c 2026 Cheng Chi. Static research profile inspired by Academic Pages.</p>
       <a href="#top">Back to top</a>
     </footer>
+
+    <dialog class="figure-viewer" aria-labelledby="figure-title">
+      <div class="figure-viewer__panel">
+        <header>
+          <h2 id="figure-title"></h2>
+          <button type="button" data-zoom>Zoom in</button>
+          <button type="button" data-close autofocus aria-label="Close figure">×</button>
+        </header>
+        <div class="figure-viewer__canvas" tabindex="0" role="region" aria-label="Publication figure">
+          <img alt="" />
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>

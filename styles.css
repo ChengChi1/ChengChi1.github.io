@@ -1498,6 +1498,112 @@ strong {
   aspect-ratio: 4 / 3;
 }
 
+.paper-schematic--image {
+  position: relative;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.paper-schematic--image::after {
+  content: "⤢";
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 22px;
+  border-radius: 4px;
+  color: white;
+  background: rgba(31, 95, 124, .85);
+  font: 18px/22px system-ui, sans-serif;
+}
+
+.paper-schematic--image:hover img,
+.paper-schematic--image:focus-visible img {
+  border-color: var(--global-link-color);
+}
+
+html:has(.figure-viewer[open]) {
+  overflow: hidden;
+}
+
+.figure-viewer {
+  width: min(94vw, 1180px);
+  height: 92vh;
+  height: 92dvh;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 0;
+  color: var(--global-text-color);
+  background: white;
+}
+
+.figure-viewer::backdrop {
+  background: rgba(12, 23, 31, .82);
+}
+
+.figure-viewer__panel {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.figure-viewer header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+#figure-title {
+  flex: 1;
+  max-height: 23vh;
+  overflow: auto;
+  font-size: clamp(.85rem, 1.5vw, 1.05rem);
+}
+
+.figure-viewer button {
+  min-width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--global-code-bg);
+  color: var(--global-link-hover-color);
+  font: 600 .85rem system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.figure-viewer [data-close] {
+  font-size: 1.6rem;
+}
+
+.figure-viewer button:hover {
+  background: var(--global-border-color);
+}
+
+.figure-viewer__canvas {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.figure-viewer__canvas img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.figure-viewer__canvas.is-zoomed img {
+  width: 200%;
+  height: 200%;
+}
+
 .paper-schematic__svg,
 .paper-schematic__image {
   display: block;

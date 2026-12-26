@@ -808,6 +808,26 @@ function enhancePublicationEntry(item, index) {
   }
 }
 
+const viewer = document.querySelector(".figure-viewer");
+const viewerImage = viewer.querySelector("img");
+const viewerCanvas = viewer.querySelector(".figure-viewer__canvas");
+const zoomButton = viewer.querySelector("[data-zoom]");
+
+function setFigureZoom(zoomed) {
+  viewerCanvas.classList.toggle("is-zoomed", zoomed);
+  zoomButton.textContent = zoomed ? "Fit" : "Zoom in";
+  viewerCanvas.scrollLeft = (viewerCanvas.scrollWidth - viewerCanvas.clientWidth) / 2;
+  viewerCanvas.scrollTop = (viewerCanvas.scrollHeight - viewerCanvas.clientHeight) / 2;
+}
+
+zoomButton.addEventListener("click", () => {
+  setFigureZoom(!viewerCanvas.classList.contains("is-zoomed"));
+});
+viewer.querySelector("[data-close]").addEventListener("click", () => viewer.close());
+viewer.addEventListener("click", (event) => {
+  if (event.target === viewer) viewer.close();
+});
+
 function makePaperSchematic(item, index) {
   const publicationIndex = getPublicationIndex(item, index);
 
@@ -821,7 +841,7 @@ function makePaperSchematic(item, index) {
   const paperFigureSource = paperFigureSources[publicationIndex];
 
   if (paperFigureSource) {
-    const figure = document.createElement("figure");
+    const figure = document.createElement("button");
     const image = document.createElement("img");
 
     figure.className = "paper-schematic paper-schematic--image";
@@ -831,6 +851,16 @@ function makePaperSchematic(item, index) {
     image.loading = "lazy";
     image.decoding = "async";
 
+    figure.type = "button";
+    figure.setAttribute("aria-label", `Enlarge figure for ${title}`);
+    figure.setAttribute("aria-haspopup", "dialog");
+    figure.addEventListener("click", () => {
+      viewer.querySelector("#figure-title").textContent = title;
+      viewerImage.src = image.src;
+      viewerImage.alt = image.alt;
+      viewer.showModal();
+      setFigureZoom(false);
+    });
     figure.append(image);
     item.classList.add("archive__item--visual");
     item.prepend(figure);
