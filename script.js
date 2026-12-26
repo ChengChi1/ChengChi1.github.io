@@ -340,13 +340,13 @@ const publicationAuthors = [
   "C. Yu, L. Cai, C. Chi, S. Mashruk, A. Valera-Medina, and U. Maas",
   "C. Chi, W. Guan, Z. Ou, K. Sundmacher, and D. Thévenin",
   "Z. Ou, L. Guo, C. Chi, J. Zhao, H. Jin, and D. Thévenin",
-  "Z. Ou, L. Guo, C. Chi, et al.",
+  "Z. Ou, L. Guo, C. Chi, S. Zhu, C. Ren, H. Jin, and D. Thévenin",
   "C. Chi, Z. Ou, C. Yu, W. Han, and D. Thévenin",
   "A. Hemaizia, D. Thévenin, and C. Chi",
   "C. Chi, H. Theisel, and D. Thévenin",
   "C. Chi, D. Thévenin, A. J. Smits, S. Wolligandt, and H. Theisel",
   "Z. Zhang, A. Abdelsamie, C. Chi, D. Thévenin, and K. H. Luo",
-  "C. Chi, W. Guan, V. Inna, and D. Thévenin",
+  "C. Chi, V. Inna, W. Guan, and D. Thévenin",
   "W. Guan, C. Chi, W. Liang, and D. Thévenin",
   "C. Chi and D. Thévenin",
   "C. Chi, W. Han, and D. Thévenin",
@@ -357,7 +357,7 @@ const publicationAuthors = [
   "Y. Wang, C. Xu, C. Chi, Y. Yang, and Z. Chen",
   "C. Chi, A. Abdelsamie, and D. Thévenin",
   "C. Chi, A. Abdelsamie, and D. Thévenin",
-  "C. Chi, A. Dernbecher, K. P. R. Subramanian, et al.",
+  "C. Chi, A. Dernbecher, K. P. R. Subramanian, J. J. Rico, A. Dieguez-Alonso, S. Adhikari, S. Deng, and D. Thévenin",
   "W. Guan, C. Chi, A. G. Szanthoffer, and D. Thévenin",
   "W. Guan, A. Abdelsamie, C. Chi, Z. He, and D. Thévenin",
   "C. Chi, S. Sreekumar, and D. Thévenin",
@@ -366,14 +366,20 @@ const publicationAuthors = [
   "C. Chi, G. Janiga, K. Zähringer, and D. Thévenin",
   "C. Chi, G. Janiga, A. Abdelsamie, K. Zähringer, T. Turányi, and D. Thévenin",
   "W. Guan, F. Gharibi, C. Chi, A. Abdelsamie, and D. Thévenin",
-  "Z. Ou, Y. Wan, C. Chi, Q. Xue, and D. Thévenin",
+  "Z. Ou, Q. Xue, Y. Wan, H. Wei, C. Chi, and D. Thévenin",
   "Z. Ou, Y. Wan, Q. Xue, C. Chi, F. Gharibi, and D. Thévenin",
-  "A. Abdelsamie, S. Voss, C. Chi, et al.",
+  "A. Abdelsamie, S. Voß, P. Berg, C. Chi, C. Arens, D. Thévenin, and G. Janiga",
   "S. Wolligandt, C. Rössl, C. Chi, D. Thévenin, and H. Theisel",
   "Z. Ou, C. Chi, L. Guo, and D. Thévenin",
   "A. Abdelsamie, C. Chi, M. Nanjaiah, I. Skenderović, S. Suleiman, and D. Thévenin",
   "C. Chi, A. Abdelsamie, and D. Thévenin",
   "C. Chi, B. J. Lee, and H. G. Im",
+  "C. Chi, R. Kurose, and D. Thévenin",
+  "C. Chi, M. Ihme, R. Kurose, and D. Thévenin",
+  "C. Chi and M. Ihme",
+  "Y. Wang, X. Chen, S. Xie, A. Scholtissek, C. Chi, C. Hasse, and Z. Chen",
+  "F. Meng, D. Fan, C. Chi, Y. Tang, W. Han, and L. Yang",
+  "R. Al-Hamadi, A. Abdelsamie, C. Chi, G. Janiga, and D. Thévenin",
 ];
 
 const correspondingAuthorPaperIndices = new Set([
@@ -434,6 +440,7 @@ function reorderPublicationItemsByRoleAndYear() {
 
 const venueAbbreviations = {
   "Applications in Energy and Combustion Science": "Appl. Energy Combust. Sci.",
+  "Chinese Journal of Aeronautics": "Chin. J. Aeronaut.",
   "Combustion and Flame": "Combust. Flame",
   "Computers and Fluids": "Comput. Fluids",
   "Energy & Fuels": "Energy Fuels",
@@ -442,6 +449,7 @@ const venueAbbreviations = {
   "Flow, Turbulence and Combustion": "Flow Turbul. Combust.",
   Fuel: "Fuel",
   "International Journal for Numerical Methods in Fluids": "Int. J. Numer. Meth. Fluids",
+  "International Journal of Hydrogen Energy": "Int. J. Hydrogen Energy",
   "Journal of Computational Physics": "J. Comput. Phys.",
   "Journal of Fluid Mechanics": "J. Fluid Mech.",
   "Journal of Thermal Science": "J. Therm. Sci.",
@@ -511,6 +519,7 @@ function getSchematicTheme(item) {
     item.closest(".research-branch--with-papers") ||
     item.closest(".research-domain--with-papers");
 
+  if (themeHost?.id === "theme-waste-conversion") return schematicThemes["theme-interphase"];
   return schematicThemes[themeHost?.id] || schematicThemes["theme-other"];
 }
 
@@ -830,7 +839,7 @@ function makePaperSchematic(item, index) {
 
   const meta = getSchematicTheme(item);
   const features = detectPaperFeatures(title);
-  const id = `paper-schematic-${publicationIndex}`;
+  const id = `paper-schematic-${index}`;
   const overlay = schematicOverlay(features, id, meta.accent, meta.secondary);
   const motif = schematicMotif(meta.kind, id, meta.accent, meta.secondary);
   const figure = document.createElement("figure");
