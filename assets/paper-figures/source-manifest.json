@@ -293,5 +293,53 @@
     "source": "/var/folders/0b/1kymtyp50cjgml2h_35mzvr40000gn/T/codex-clipboard-cd0a1298-ea16-4dba-b890-08e8ab2bbd32.png",
     "label": "Improved ghost-cell IBM for compressible flows",
     "status": "ok"
+  },
+  {
+    "index": 43,
+    "file": "assets/paper-figures/paper-43.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0360319926054868-gr3.jpg",
+    "label": "Lean hydrogen flame propagation",
+    "figure": 3,
+    "status": "ok"
+  },
+  {
+    "index": 44,
+    "file": "assets/paper-figures/paper-44.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026006838-gr4.jpg",
+    "label": "Flame stretching and distortion",
+    "figure": 4,
+    "status": "ok"
+  },
+  {
+    "index": 45,
+    "file": "assets/paper-figures/paper-45.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S154074892600773X-gr3.jpg",
+    "label": "Preferential diffusion in turbulent premixed combustion",
+    "figure": 3,
+    "status": "ok"
+  },
+  {
+    "index": 46,
+    "file": "assets/paper-figures/paper-46.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026005675-gr12.jpg",
+    "label": "Forced ignition of premixed cool flames",
+    "figure": 12,
+    "status": "ok"
+  },
+  {
+    "index": 47,
+    "file": "assets/paper-figures/paper-47.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1000936126001652-gr1.jpg",
+    "label": "Autoignition in homogeneous isotropic turbulence",
+    "figure": 1,
+    "status": "ok"
+  },
+  {
+    "index": 48,
+    "file": "assets/paper-figures/paper-48.jpg",
+    "source": "https://ars.els-cdn.com/content/image/1-s2.0-S1674200126003147-gr11.jpg",
+    "label": "Cellulose pyrolysis and two-particle interactions",
+    "figure": 11,
+    "status": "ok"
   }
 ]

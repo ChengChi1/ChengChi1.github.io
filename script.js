@@ -326,7 +326,7 @@ initializeResearchIslands();
 const publicationItems = document.querySelectorAll(".theme-papers .archive__item");
 const paperFigureAssetVersion = "restored-20260811";
 const paperFigureSources = Array.from(
-  { length: 42 },
+  { length: 48 },
   (_, index) =>
     `assets/paper-figures/paper-${String(index + 1).padStart(2, "0")}.jpg?v=${paperFigureAssetVersion}`,
 );
