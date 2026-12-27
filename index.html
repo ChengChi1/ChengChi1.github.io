@@ -81,7 +81,7 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=71" />
+    <link rel="stylesheet" href="styles.css?v=72" />
     <script src="script.js?v=78" defer></script>
   </head>
   <body>
@@ -243,7 +243,7 @@
               <div>
                 <p class="eyebrow">Five cities</p>
                 <h2 class="display">My journey</h2>
-                <p class="story">I started studying engineering in Wuhan. Since then, my work has taken me to the Red Sea, the banks of the Elbe, and research groups in France and Japan.</p>
+                <p class="story">I studied engineering in Wuhan and earned my master’s degree in Thuwal. My doctoral research brought me to Magdeburg, where I now lead a research group. Collaborations have taken me to Toulouse and Kyoto.</p>
                 <div id="stop" aria-live="polite"></div>
                 <div class="steps"><button aria-label="Previous city" data-step="-1">←</button><span id="position"></span><button aria-label="Next city" data-step="1">→</button></div>
               </div>
@@ -365,46 +365,46 @@
         <section class="wrap panel" id="perspective">
           <p class="eyebrow">How I work</p>
           <h2 class="display" style="text-wrap: balance">How can we understand and predict complex reactive flows?</h2>
-          <p class="story wide">Reactive flows emerge from the intricate interplay of fluid motion, chemical reactions, and transport processes across multiple scales. I combine high-fidelity numerical simulations and scientific AI to uncover fundamental physical mechanisms, understand emergent phenomena, and develop predictive models for complex reacting systems.</p>
+          <p class="story wide">In a turbulent flame, eddies stretch the flame front while heat and chemical species diffuse across it. I use direct numerical simulation (DNS) to resolve these processes and study how they affect ignition, flame propagation, and extinction. I combine the simulation data with scientific AI to develop reduced models for energy and propulsion systems.</p>
           <div class="studies">
             <figure>
               <div class="simulation">
-                <video src="assets/flame-wall.mp4" aria-label="Flames near walls" aria-description="Watch how turbulence shapes the flame near the channel walls." muted loop playsinline preload="metadata"></video>
+                <video src="assets/flame-wall.mp4" aria-label="Flame–wall interaction" muted loop playsinline preload="metadata"></video>
               </div>
-              <figcaption><a href="#theme-wall-flame">Flames near walls&nbsp;↗</a></figcaption>
+              <figcaption><a href="#theme-wall-flame">Flame–wall interaction&nbsp;↗</a><span>A turbulent premixed flame interacts with the channel walls.</span></figcaption>
             </figure>
             <figure>
               <div class="simulation">
-                <video src="assets/flame-pair.mp4" aria-label="Flames in turbulence" aria-description="High (blue) and low (red) Karlovitz numbers at low Reynolds number. Both clips are scaled to the same playback duration." muted loop playsinline preload="metadata"></video>
+                <video src="assets/flame-pair.mp4" aria-label="Turbulent flame kernels" muted loop playsinline preload="metadata"></video>
               </div>
-              <figcaption><a href="#theme-flow">Flames in turbulence&nbsp;↗</a></figcaption>
+              <figcaption><a href="#theme-flow">Flame kernels&nbsp;↗</a><span>High (left) and low (right) Karlovitz numbers at low Reynolds number. Times normalized for display.</span></figcaption>
             </figure>
             <figure>
               <div class="simulation">
-                <video src="assets/interphase-vorticity.mp4" aria-label="Heat and mass transfer" aria-description="Vorticity reveals the wake that forms behind a particle." muted loop playsinline preload="metadata"></video>
+                <video src="assets/interphase-vorticity.mp4" aria-label="Particle wake" muted loop playsinline preload="metadata"></video>
               </div>
-              <figcaption><a href="#theme-interphase">Heat and mass transfer&nbsp;↗</a></figcaption>
+              <figcaption><a href="#theme-interphase">Particle wake&nbsp;↗</a><span>Vorticity in the wake of a shrinking particle.</span></figcaption>
             </figure>
           </div>
           <div class="links"><a href="#research">Explore my research →</a><a href="#projects">Projects &amp; funding →</a></div>
         </section>
 
         <section class="band" id="latest">
-          <div class="wrap"><p class="eyebrow">Recent work</p><h2 class="display">Latest publications</h2>
+          <div class="wrap"><p class="eyebrow">Selected research</p><h2 class="display">Recent publications</h2>
             <div id="recent-list" class="paper-list"></div>
             <a class="text-link" href="#publications">Browse all publications →</a>
           </div>
         </section>
         <section class="wrap panel teaching" id="teaching">
           <div><p class="eyebrow">In the classroom</p><h2 class="display">Teaching</h2>
-          <p class="story">At Magdeburg, I teach the physics of fluid motion and the numerical methods we use to study it. The two subjects meet in a question that runs through my research, too. How can we tell whether a simulation captures the physics we care about?</p>
+          <p class="story">My courses connect the physics of fluid motion with the numerical methods used to simulate it. A central question is how to distinguish a physical effect from an error introduced by the numerical method.</p>
           <a class="text-link" href="#projects">Projects, supervision &amp; honors →</a>
           <div id="courses" style="margin-top:20px"></div></div>
           <img src="assets/lecture-hall.jpg" width="1280" height="960" loading="lazy" alt="Sunlight falls across the rows of seats and a forest mural in a lecture hall." style="display:block;width:100%;height:auto;border-radius:8px">
         </section>
         <section class="band" id="places">
           <div class="wrap">
-            <p class="eyebrow">Collaborations</p>
+            <p class="eyebrow">Research collaborations</p>
             <h2 class="display">Life in science</h2>
             <div class="places">
               <figure>
@@ -412,7 +412,8 @@
                   <img loading="lazy" src="assets/magdeburg-skyline.jpg" alt="The Elbe curves past Magdeburg’s rooftops and the twin towers of the cathedral" style="display:block;object-position:50% 85%">
                 </button>
                 <figcaption><h3>Magdeburg</h3>
-                  <p>I came here for my doctorate in 2015. Six years later, I began leading a group at Otto von Guericke University.</p>
+                  <div class="appointment"><span>Otto von Guericke University</span><span>Since 2021</span></div>
+                  <p>I lead a research group in computational fluid dynamics. We study how turbulence, molecular diffusion, and chemical reactions interact in premixed flames.</p>
                 </figcaption>
               </figure>
               <figure>
@@ -420,7 +421,8 @@
                   <img loading="lazy" src="assets/toulouse-visit.jpg" alt="A rocket rises above a garden of cacti at Cité de l’espace in Toulouse" style="display:block;object-position:50% 12%">
                 </button>
                 <figcaption><h3>Toulouse</h3>
-                  <p>Prof. Bénédicte Cuenot hosted my 2024 visit to CERFACS. Our <a href="https://doi.org/10.1017/jfm.2026.11189">joint paper on flame-wall interactions</a> explores how a flame changes as it approaches a wall.</p>
+                  <div class="appointment"><span>CERFACS</span><span>2024</span></div>
+                  <p>I visited Prof. Bénédicte Cuenot’s group at CERFACS. Our <a href="https://doi.org/10.1017/jfm.2026.11189">joint paper on flame-wall interactions</a> examines why chemical flame thickness increases near a wall in turbulent channel flow.</p>
                 </figcaption>
               </figure>
               <figure>
@@ -428,7 +430,8 @@
                   <img loading="lazy" src="assets/japan-visit.webp" alt="Cheng standing in front of a temple in Japan" style="display:block;object-position:50% 4%">
                 </button>
                 <figcaption><h3>Kyoto</h3>
-                  <p>In 2026 I visited Kyoto University, hosted by Prof. Ryoichi Kurose. One question we’ve studied together is how <a href="https://doi.org/10.1016/j.ijhydene.2026.158848">lean hydrogen flames spread</a> in turbulence.</p>
+                  <div class="appointment"><span>Kyoto University</span><span>2026</span></div>
+                  <p>Prof. Ryoichi Kurose hosted me as a visiting scholar. We investigated how turbulence and thermodiffusive instability affect the <a href="https://doi.org/10.1016/j.ijhydene.2026.158848">propagation speed of lean hydrogen flames</a>.</p>
                 </figcaption>
               </figure>
             </div>
@@ -449,7 +452,7 @@
         <header class="page__header">
           <p class="eyebrow">Research</p><div class="links"><a href="#theme-publications">Research themes ↓</a><a href="#projects">Projects &amp; funding →</a></div>
           <h1 class="page__title">
-            An intelligent solution to
+            Modeling and prediction of
             <button
               class="definition-trigger definition-trigger--title"
               type="button"
@@ -457,7 +460,7 @@
               aria-controls="multiscale-definition"
               data-definition-trigger
             >
-              multi-scale reacting flows
+              multiscale reacting flows
             </button>
           </h1>
           <div
@@ -468,11 +471,7 @@
             hidden
           >
             <p>
-              Reactive flow constitutes the physical foundation for
-              <strong class="definition-highlight">sustainable energy and propulsion</strong>.
-              Its multiscale nature introduces non-equilibrium processes that generate intermittent rare
-              events, including extinction, reignition, abnormal pollutant emissions, extreme curvature,
-              strain, and burning rates, making prediction and modeling especially challenging.
+              In a reacting flow, fluid motion transports heat and chemical species, while reactions change the temperature, composition, and density of the fluid. In <strong class="definition-highlight">energy and propulsion systems</strong>, these processes act over different length and time scales. A model must capture their coupling to predict events such as local extinction and reignition.
             </p>
           </div>
           <ol class="research-workflow" aria-label="Closed-loop research workflow">
@@ -482,8 +481,8 @@
                 <span class="research-workflow__icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"></path><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"></path></svg>
                 </span>
-                <h2>First-principles data generation</h2>
-                <p>Perform high-fidelity DNS of canonical and lab-scale configurations to generate fully resolved datasets covering relevant multiscale reacting-flow processes.</p>
+                <h2>Direct numerical simulation</h2>
+                <p>Resolve the flow, species transport, and chemical reactions in canonical flows and laboratory configurations. Use these simulations as reference data for model development.</p>
               </a>
             </li>
             <li id="workflow-step-2">
@@ -500,10 +499,9 @@
                     aria-controls="nonequilibrium-definition"
                     data-definition-trigger
                   >
-                    Non-equilibrium physics discovery
-                  </button>
-                </h2>
-                <p>Identify the mechanisms, characteristic timescales, state variables, history dependence, and signatures responsible for chemical, thermal, and transport non-equilibrium.</p>
+                    Non-equilibrium processes
+                  </button></h2>
+                <p>Compare chemical and transport time scales to identify when the flame response depends on its history.</p>
                 <div
                   class="definition-popover definition-popover--workflow"
                   id="nonequilibrium-definition"
@@ -512,9 +510,7 @@
                   hidden
                 >
                   <p>
-                    <strong>Non-equilibrium reacting flows:</strong> the fast-reaction (chemical-equilibrium)
-                    assumption fails when the timescale of another physical process, such as convection or
-                    diffusion, becomes comparable to or smaller than the flame timescale.
+                    <strong>Chemical non-equilibrium</strong> can arise when mixing or heat loss changes local conditions faster than chemical reactions can restore equilibrium. The local composition can then depend on the history of mixing and heat transfer.
                   </p>
                   <figure class="definition-figure">
                     <img
@@ -531,8 +527,8 @@
                 <span class="research-workflow__icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" focusable="false"><rect x="9" y="2" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="16" y="16" width="6" height="6" rx="1"></rect><path d="M12 8v4M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path></svg>
                 </span>
-                <h2>Physics-based non-Markovian manifold learning</h2>
-                <p>Use the DNS datasets and discovered physics to construct <strong>dynamic, history-aware low-dimensional manifolds</strong>, embedding conservation laws, thermochemical constraints, and appropriate memory variables.</p>
+                <h2>Non-Markovian reduced models</h2>
+                <p>Use simulation data to learn <strong>low-dimensional manifolds</strong> that retain information about past states. Constrain the models with conservation laws and thermochemical relations.</p>
               </div>
             </li>
             <li id="workflow-step-4">
@@ -541,8 +537,8 @@
                 <span class="research-workflow__icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" focusable="false"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
                 </span>
-                <h2>Physics-preserving scale-up</h2>
-                <p>Incorporate the learned manifolds into affordable LES/RANS or other system-scale simulation frameworks for practical sustainable-energy and propulsion systems.</p>
+                <h2>Model integration</h2>
+                <p>Incorporate the reduced models into large-eddy simulations (LES) and Reynolds-averaged Navier–Stokes (RANS) calculations of energy and propulsion systems.</p>
               </div>
             </li>
             <li>
@@ -552,7 +548,7 @@
                   <svg viewBox="0 0 24 24" focusable="false"><path d="M10 2v7.3L4.5 19a2 2 0 0 0 1.75 3h11.5a2 2 0 0 0 1.75-3L14 9.3V2"></path><path d="M8.5 2h7M6.5 18h11"></path></svg>
                 </span>
                 <h2>Experimental validation</h2>
-                <p>Validate the predicted integral performance and, importantly, <strong>non-equilibrium observables and transient responses</strong> against experiments across relevant operating conditions.</p>
+                <p>Compare predictions with measurements across operating conditions, including both overall performance and <strong>transient flame responses</strong>.</p>
               </div>
             </li>
             <li class="research-workflow__diagnosis">
@@ -561,34 +557,34 @@
                 <span class="research-workflow__icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" focusable="false"><path d="M6 3v12"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="6" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
                 </span>
-                <h2>Discrepancy diagnosis and adaptive enrichment</h2>
-                <p>Locate the source of model-experiment discrepancy, correct the responsible layer, and repeat the validation loop.</p>
+                <h2>Model refinement</h2>
+                <p>Trace discrepancies to gaps in the simulation data, missing state variables, or modeling assumptions. Revise the model and repeat the comparison with experiments.</p>
                 <ul class="research-workflow__branches" aria-label="Corrective branches">
                   <li data-loop-return="workflow-step-1">
-                    <strong>Missing physics / uncovered regime</strong>
-                    <a class="research-workflow__return" href="#workflow-step-1" aria-label="Targeted DNS; return to Step 1">
-                      <span class="research-workflow__return-action">Targeted DNS</span>
+                    <strong>Gaps in simulation data</strong>
+                    <a class="research-workflow__return" href="#workflow-step-1" aria-label="Run targeted DNS; return to Step 1">
+                      <span class="research-workflow__return-action">Run targeted DNS</span>
                       <span class="research-workflow__return-target">Return to Step 1</span>
                     </a>
                   </li>
                   <li data-loop-return="workflow-step-2">
-                    <strong>Incorrect state / memory</strong>
-                    <a class="research-workflow__return" href="#workflow-step-2" aria-label="Revisit physics; return to Step 2">
-                      <span class="research-workflow__return-action">Revisit physics</span>
+                    <strong>Missing state variables</strong>
+                    <a class="research-workflow__return" href="#workflow-step-2" aria-label="Reassess time scales; return to Step 2">
+                      <span class="research-workflow__return-action">Reassess time scales</span>
                       <span class="research-workflow__return-target">Return to Step 2</span>
                     </a>
                   </li>
                   <li data-loop-return="workflow-step-3">
-                    <strong>Manifold deficiency</strong>
-                    <a class="research-workflow__return" href="#workflow-step-3" aria-label="Retrain manifold; return to Step 3">
-                      <span class="research-workflow__return-action">Retrain manifold</span>
+                    <strong>Errors in the learned manifold</strong>
+                    <a class="research-workflow__return" href="#workflow-step-3" aria-label="Refit the manifold; return to Step 3">
+                      <span class="research-workflow__return-action">Refit the manifold</span>
                       <span class="research-workflow__return-target">Return to Step 3</span>
                     </a>
                   </li>
                   <li data-loop-return="workflow-step-4">
-                    <strong>Incorrect scale-up / combustion model</strong>
-                    <a class="research-workflow__return" href="#workflow-step-4" aria-label="Revise scale-up model; return to Step 4">
-                      <span class="research-workflow__return-action">Revise scale-up model</span>
+                    <strong>Errors in the combustion model</strong>
+                    <a class="research-workflow__return" href="#workflow-step-4" aria-label="Revise the combustion model; return to Step 4">
+                      <span class="research-workflow__return-action">Revise the combustion model</span>
                       <span class="research-workflow__return-target">Return to Step 4</span>
                     </a>
                   </li>
@@ -606,7 +602,7 @@
               <div class="research-domain__header">
                 <h3 id="theme-noneq" class="theme-title">
                   <svg class="theme-icon" aria-hidden="true"><use href="#icon-database-flow"></use></svg>
-                  High-fidelity reacting flow database
+                  Direct numerical simulations of reacting flows
                 </h3>
               </div>
 
@@ -618,7 +614,7 @@
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
                       <h4>Flame-wall interactions</h4>
-                      <p><span>Small timescale:</span> wall thermal diffusion.</p>
+                      <p>How do heat loss and the boundary conditions for species diffusion affect flame thickness and quenching near a wall?</p>
                     </div>
                   </div>
                   <figure class="research-branch__media">
@@ -652,8 +648,8 @@
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-flow"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>High-Karlovitz-number flames</h4>
-                      <p><span>Small timescale:</span> Kolmogorov-scale turbulent motion.</p>
+                      <h4>Turbulent premixed flames</h4>
+                      <p>The four simulations compare flame surface evolution at high and low Karlovitz (Ka) and Reynolds (Re) numbers. Ka compares the flame time scale with the Kolmogorov time scale.</p>
                     </div>
                   </div>
                   <figure class="research-branch__media research-branch__media--movies high-ka-movies" aria-label="High- and low-Karlovitz flame evolution at different Reynolds numbers">
@@ -700,7 +696,7 @@
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
                       <h4>Stratified flames</h4>
-                      <p><span>Small timescale:</span> species and molecular diffusion.</p>
+                      <p>How do gradients in mixture composition and differences in species diffusivity affect local flame propagation?</p>
                     </div>
                   </div>
                   <figure class="research-branch__media research-branch__media--movies stratified-movies" aria-label="Evolution of five stratified-flame cases">
@@ -743,7 +739,7 @@
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
                       <h4>Flames near flammability limits</h4>
-                      <p><span>Large timescale:</span> flame propagation.</p>
+                      <p>What determines whether a flame can sustain propagation as the mixture approaches a flammability limit?</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Reaction-induced non-equilibrium journal articles">
@@ -753,19 +749,19 @@
                 </article>
 
                 <article class="research-branch research-branch--with-papers" id="theme-interphase">
-                  <p class="research-branch__axis">Interphase heat/mass-transfer-induced non-equilibrium</p>
+                  <p class="research-branch__axis">Non-equilibrium at fluid–solid interfaces</p>
                   <div class="research-branch__heading">
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-interphase"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Interphase heat/mass transfer</h4>
-                      <p><span>Small timescale:</span> particle size/shape evolution and fluid-solid thermal/species exchange.</p>
+                      <h4>Heat and mass transfer between phases</h4>
+                      <p>The animation shows how vorticity evolves in the wake of a shrinking particle. The simulations resolve the flow around the moving fluid–solid interface.</p>
                     </div>
                   </div>
                   <figure class="research-branch__media">
                     <video src="assets/interphase-vorticity.mp4" poster="assets/interphase-vorticity-poster.jpg" autoplay muted loop playsinline controls preload="metadata" width="856" height="390" style="display:block;width:100%;height:auto" aria-label="Vorticity evolution around a shrinking particle and its wake"></video>
                   </figure>
-                  <details class="theme-papers" aria-label="Interphase heat/mass-transfer-induced non-equilibrium journal articles">
+                  <details class="theme-papers" aria-label="Non-equilibrium at fluid–solid interfaces journal articles">
                     <summary class="theme-papers__summary">Journal articles <span>5</span></summary>
                     <div class="list__item"><article class="archive__item" data-paper-index="48"><p class="page__meta">2026</p><h5 class="archive__item-title">Two-dimensional PR-DNS of cellulose pyrolysis: Parametric and two-particle interaction studies.</h5><p class="archive__item-excerpt"><em>Particuology</em>. <a class="paper-link" href="https://doi.org/10.1016/j.partic.2026.08.036" target="_blank" rel="noopener">Paper</a></p></article></div>
                     <div class="list__item"><article class="archive__item" data-paper-index="10"><p class="page__meta">2025</p><h5 class="archive__item-title">A generalized memory effect in fluid/flame dynamics due to unsteady events.</h5><p class="archive__item-excerpt"><em>Particuology</em>. <a class="paper-link" href="https://doi.org/10.1016/j.partic.2025.05.021" target="_blank" rel="noopener">Paper</a></p></article></div>
@@ -776,16 +772,16 @@
                 </article>
 
                 <article class="research-branch research-branch--with-papers" id="theme-porous">
-                  <p class="research-branch__axis">Porous-matrix-induced non-equilibrium</p>
+                  <p class="research-branch__axis">Non-equilibrium in porous media</p>
                   <div class="research-branch__heading">
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-porous"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Porous-matrix reacting transport</h4>
-                      <p><span>Small timescale:</span> pore-scale transport and matrix heat/mass exchange.</p>
+                      <h4>Reactive transport in porous media</h4>
+                      <p>How do pore geometry and transport between the fluid and solid matrix affect local reaction rates?</p>
                     </div>
                   </div>
-                  <details class="theme-papers" aria-label="Porous-matrix-induced non-equilibrium journal articles">
+                  <details class="theme-papers" aria-label="Non-equilibrium in porous media journal articles">
                     <summary class="theme-papers__summary">Journal articles <span>2</span></summary>
                     <div class="list__item"><article class="archive__item" data-paper-index="35"><p class="page__meta">2024</p><h5 class="archive__item-title">A parameter-free and monolithic approach for multiscale simulations of flow, transport, and chemical reactions in porous media.</h5><p class="archive__item-excerpt"><em>Journal of Computational Physics</em>. <a class="paper-link" href="https://doi.org/10.1016/j.jcp.2024.113203" target="_blank" rel="noopener">Paper</a></p></article></div>
                     <div class="list__item"><article class="archive__item" data-paper-index="36"><p class="page__meta">2024</p><h5 class="archive__item-title">A one-domain pore-resolved approach for multiphase flows in porous media.</h5><p class="archive__item-excerpt"><em>Physics of Fluids</em>. <a class="paper-link" href="https://doi.org/10.1063/5.0213679" target="_blank" rel="noopener">Paper</a></p></article></div>
@@ -799,18 +795,18 @@
               <div class="research-domain__header">
                 <h3 id="theme-methodology" class="theme-title">
                   <svg class="theme-icon" aria-hidden="true"><use href="#icon-methods"></use></svg>
-                  Numerical algorithm and AI methodology
+                  Numerical methods and scientific AI
                 </h3>
               </div>
-              <div class="research-branches research-branches--papers" aria-label="Numerical algorithm and AI methodology sub-themes">
+              <div class="research-branches research-branches--papers" aria-label="Numerical methods and scientific AI sub-themes">
                 <article class="research-branch research-branch--with-papers" id="theme-ai-methodology">
                   <p class="research-branch__axis">Learning and reduced-order modeling</p>
                   <div class="research-branch__heading research-branch__heading--method">
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-ai"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>AI methodology</h4>
-                      <p>Physics-based learning, dynamic non-Markovian manifolds, neural reduced-order models, and multiscale data decomposition.</p>
+                      <h4>Machine learning for reacting flows</h4>
+                      <p>We train neural networks to approximate chemical kinetics and flamelet manifolds. Multiscale decomposition helps isolate the flow structures that interact with the flame.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="AI methodology journal articles">
@@ -831,7 +827,7 @@
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
                       <h4>Immersed boundary method</h4>
-                      <p>Ghost-cell formulations for incompressible, compressible, and reacting flows with conjugate interphase transport.</p>
+                      <p>We use ghost cells to impose boundary conditions on immersed surfaces in incompressible, compressible, and reacting flows. This lets us resolve heat transfer between fluids and solids on a fixed grid.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Immersed boundary method journal articles">
@@ -850,8 +846,8 @@
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-marker"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Heat release rate marker</h4>
-                      <p>Optimal chemical observables that robustly identify heat release in premixed reacting-flow fields.</p>
+                      <h4>Markers of heat release rate</h4>
+                      <p>We compare chemical species and combinations of species as indicators of local heat release rate in premixed flames.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Heat release rate marker journal articles">
@@ -869,8 +865,8 @@
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-chemistry-reduction"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Chemistry reduction</h4>
-                      <p>Accurate, low-stiffness kinetic mechanisms tailored for high-fidelity turbulent combustion simulations.</p>
+                      <h4>Reduced chemical mechanisms</h4>
+                      <p>We develop reduced kinetic mechanisms for ammonia blends and assess how reducing chemical stiffness affects computational cost and predictive accuracy.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Chemistry reduction journal articles">
@@ -886,17 +882,17 @@
               <div class="research-domain__header">
                 <h3 id="theme-application" class="theme-title">
                   <svg class="theme-icon" aria-hidden="true"><use href="#icon-application"></use></svg>
-                  Sustainable energy and propulsion application
+                  Applications in energy and propulsion
                 </h3>
               </div>
-              <div class="research-branches research-branches--papers" aria-label="Sustainable energy and propulsion application sub-themes">
+              <div class="research-branches research-branches--papers" aria-label="Applications in energy and propulsion sub-themes">
                 <article class="research-branch research-branch--with-papers" id="theme-waste-conversion">
                   <div class="research-branch__heading research-branch__heading--method">
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-waste-conversion"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Thermal conversion of biomass and plastic wastes</h4>
-                      <p>High-fidelity modeling and learned kinetics for pyrolysis and supercritical-water gasification of renewable and waste feedstocks.</p>
+                      <h4>Pyrolysis and gasification</h4>
+                      <p>We combine simulations and learned reaction kinetics to study cellulose pyrolysis. We also simulate the gasification of polypropylene and coal in supercritical water.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Thermal conversion of biomass and plastic wastes journal articles">
@@ -913,8 +909,8 @@
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-engine"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Combustion engine</h4>
-                      <p>Pre-chamber turbulent-jet ignition and reactivity stratification for efficient, fuel-flexible gas engines.</p>
+                      <h4>Gas engines</h4>
+                      <p>How do turbulent jets from a prechamber and spatial variations in mixture reactivity influence ignition in the main chamber?</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Combustion engine journal articles">
@@ -929,8 +925,8 @@
                     <svg class="theme-icon" aria-hidden="true"><use href="#icon-turbine"></use></svg>
                     <span class="research-branch__icon-rule" aria-hidden="true"></span>
                     <div class="research-branch__heading-text">
-                      <h4>Gas turbine</h4>
-                      <p>Fuel-injector mixing, flame stabilization, and turbulent spray combustion in propulsion-relevant combustor configurations.</p>
+                      <h4>Gas turbines</h4>
+                      <p>We study how injector geometry affects spray combustion and how mixing influences flame stabilization in reacting jets.</p>
                     </div>
                   </div>
                   <details class="theme-papers" aria-label="Gas turbine journal articles">
@@ -1082,7 +1078,7 @@
             </article>
             <article class="teaching-card">
               <p class="page__meta">Teaching</p>
-              <h3>Advanced Fluid Dynamics and CFD</h3>
+              <h3>Courses</h3>
               <ul class="funding-list teaching-list" aria-label="Teaching activities">
                 <li>
                   <h4>Advanced Fluid Dynamics</h4>
@@ -1095,7 +1091,7 @@
                   <h4>Computational Fluid Dynamics</h4>
                   <dl>
                     <div><dt>Full lectureship</dt><dd>10/2025-02/2026; 10/2024-02/2025</dd></div>
-                    <div><dt>TA + part lectureship</dt><dd>04/2024-07/2024; 10/2023-02/2024</dd></div>
+                    <div><dt>Teaching assistant and co-lecturer</dt><dd>04/2024-07/2024; 10/2023-02/2024</dd></div>
                     <div><dt>Teaching assistant</dt><dd>04/2023-07/2023</dd></div>
                   </dl>
                 </li>
@@ -1169,8 +1165,8 @@
 
         </article>
       <section class="band" id="contact" aria-labelledby="contact-title">
-          <div class="wrap"><p class="eyebrow">Contact</p><h2 class="display" id="contact-title">Let’s connect</h2>
-          <p>Dr.-Ing. Cheng Chi · Otto von Guericke University Magdeburg, Germany</p>
+          <div class="wrap"><p class="eyebrow">Otto von Guericke University Magdeburg</p><h2 class="display" id="contact-title">Contact</h2>
+          <p>Dr.-Ing. Cheng Chi · Magdeburg, Germany</p>
           <p class="contact-line">
             <a href="mailto:cheng.chi@ovgu.de">cheng.chi@ovgu.de</a>
             <span>/</span>

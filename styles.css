@@ -2309,7 +2309,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #d
 .places img {width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:6px}
 .places p {font-size:16px;color:#405163}
 .places p a {text-decoration:underline;text-underline-offset:3px}
-.places small {margin-top:auto;color:#53636b;font-size:12px}
+.appointment {display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;font-size:14px;line-height:1.45;font-weight:600;color:var(--copper);border-bottom:1px solid #142f4626;padding-bottom:12px;margin-bottom:12px}
+.appointment span:last-child {white-space:nowrap;font-variant-numeric:tabular-nums;color:#4b606d}
+.places p {margin:0;line-height:1.65;text-wrap:pretty}
+.places a {text-underline-offset:3px}
+.places button {border-radius:6px;overflow:hidden}
+.studies figcaption span {display:block;margin-top:5px;font-size:14px;line-height:1.48;color:#465865;text-wrap:pretty}
+.studies figcaption a:hover {text-decoration:underline;text-underline-offset:4px}
+.studies video:focus-visible {outline:3px solid var(--copper);outline-offset:-3px}
+#research .research-branch__heading-text p {max-width:76ch;text-wrap:pretty}
+#research .research-workflow__content p {text-wrap:pretty}
 #courses .page__meta {display:none}
 #courses {padding-top:8px}
 @media(max-width:780px) {
