@@ -1164,3 +1164,13 @@ document.querySelectorAll(".simulation video").forEach(video => {
     }, {threshold:0.15}).observe(video);
   } else if (shouldPlay) play();
 });
+
+document.querySelector("#kyoto-photo")?.addEventListener("click", event => {
+  const image = event.currentTarget.querySelector("img");
+  viewer.querySelector("#figure-title").textContent = "Visit to Japan";
+  viewerImage.dataset.preview = image.src;
+  viewerImage.src = image.src;
+  viewerImage.alt = image.alt;
+  viewer.showModal();
+  setFigureZoom(false);
+});

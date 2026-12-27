@@ -82,7 +82,7 @@
       }
     </script>
     <link rel="stylesheet" href="styles.css?v=71" />
-    <script src="script.js?v=76" defer></script>
+    <script src="script.js?v=77" defer></script>
   </head>
   <body>
     <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -422,10 +422,11 @@
                 </figcaption>
               </figure>
               <figure>
-                <img loading="lazy" src="assets/kyoto.webp" alt="Kyoto University’s main gate and clock tower">
+                <button type="button" id="kyoto-photo" aria-haspopup="dialog" aria-label="View full portrait from Japan" style="border:0;background:none;padding:0;cursor:zoom-in">
+                  <img loading="lazy" src="assets/japan-visit.webp" alt="Cheng standing in front of a temple in Japan" style="display:block;object-position:50% 4%">
+                </button>
                 <figcaption><h3>Kyoto</h3>
                   <p>In 2026 I visited Kyoto University, hosted by Prof. Ryoichi Kurose. One question we’ve studied together is how <a href="https://doi.org/10.1016/j.ijhydene.2026.158848">lean hydrogen flames spread</a> in turbulence.</p>
-                  <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6_%E6%AD%A3%E9%96%80.jpg">Mont Blank rich</a> · CC0</small>
                 </figcaption>
               </figure>
             </div>
@@ -1190,9 +1191,9 @@
         <header>
           <h2 id="figure-title"></h2>
           <button type="button" data-zoom>Zoom in</button>
-          <button type="button" data-close autofocus aria-label="Close figure">×</button>
+          <button type="button" data-close autofocus aria-label="Close image">×</button>
         </header>
-        <div class="figure-viewer__canvas" tabindex="0" role="region" aria-label="Publication figure">
+        <div class="figure-viewer__canvas" tabindex="0" role="region" aria-label="Enlarged image">
           <img alt="" />
         </div>
       </div>
