@@ -10,7 +10,7 @@ if (header && nav && navToggle) {
   });
 
   nav.addEventListener("click", (event) => {
-    if (event.target.matches("a")) {
+    if (event.target.closest("a")) {
       nav.classList.remove("is-open");
       navToggle.setAttribute("aria-expanded", "false");
       header.classList.remove("is-open");
@@ -1005,3 +1005,133 @@ function foldProjectEntry(listItem) {
 document
   .querySelectorAll(".funding-card .funding-list > li, .hpc-card .funding-list > li, .teaching-card .funding-list > li, .honors-card .funding-list > li")
   .forEach(foldProjectEntry);
+
+// The journey controls and map use the same set of stops.
+const stops = [
+  ["Wuhan", "China", 604, 204, "2009 – 2013", "I earned my bachelor’s degree at Huazhong University of Science and Technology."],
+  ["Thuwal", "Saudi Arabia", 266, 243, "2013 – 2015", "I moved to the Red Sea coast for my master’s degree at King Abdullah University of Science and Technology."],
+  ["Magdeburg", "Germany", 143, 107, "2015 – present", "I completed my doctorate at the Max Planck Institute and Otto von Guericke University. I’ve led a research group at the university since 2021."],
+  ["Toulouse", "France", 96, 146, "2024", "I joined Prof. Bénédicte Cuenot’s group at CERFACS as a visiting research scientist."],
+  ["Kyoto", "Japan", 701, 184, "2026", "I spent time at Kyoto University as a visiting scholar hosted by Prof. Ryoichi Kurose."]
+];
+let stopIndex = 0;
+const pins = stops.map(([city, country, x, y], i) => {
+  const button = document.createElement("button");
+  button.style.left = x / 8 + "%";
+  button.style.top = y / 3.6 + "%";
+  button.textContent = city;
+  button.className = "pin pin-" + i;
+  button.addEventListener("click", () => selectStop(i));
+  document.querySelector(".map").append(button);
+  return button;
+});
+function selectStop(i) {
+  stopIndex = (i + stops.length) % stops.length;
+  const [city, country, , , dates, description] = stops[stopIndex];
+  pins.forEach((pin, index) => pin.setAttribute("aria-pressed", index === stopIndex));
+  document.querySelector("#stop").innerHTML =
+    "<h3>" + city + ", " + country + "</h3><span>" + dates + "</span><p>" + description + "</p>";
+  document.querySelector("#position").textContent = (stopIndex + 1) + " / " + stops.length;
+}
+document.querySelectorAll("[data-step]").forEach(button =>
+  button.addEventListener("click", () => selectStop(stopIndex + Number(button.dataset.step)))
+);
+selectStop(0);
+document.querySelector("#courses").append(document.querySelector(".teaching-card").cloneNode(true));
+
+// Build the chronological index from the existing, enhanced research entries.
+const catalog = new Map();
+const topics = new Set();
+publicationItems.forEach(item => {
+  const id = item.dataset.paperIndex;
+  const topic = item.closest(".research-island").querySelector("h4").textContent.trim();
+  topics.add(topic);
+  if (!catalog.has(id)) {
+    catalog.set(id, {
+      id, item, topics: [],
+      year: item.querySelector(".publication-entry__year").textContent.slice(0, 4),
+      text: item.textContent.toLowerCase()
+    });
+  }
+  catalog.get(id).topics.push(topic);
+});
+const papers = Array.from(catalog.values()).sort((a, b) =>
+  b.year - a.year || (a.id >= 43 ? -1 : 1) - (b.id >= 43 ? -1 : 1) || a.id - b.id
+);
+function paperCard(paper) {
+  const card = paper.item.cloneNode(true);
+  card.removeAttribute("data-paper-index");
+  card.querySelector("button").addEventListener("click", () => paper.item.querySelector("button").click());
+  const title = card.querySelector("h5");
+  const heading = document.createElement("h3");
+  heading.className = title.className;
+  heading.textContent = title.textContent;
+  title.replaceWith(heading);
+  return card;
+}
+const search = document.querySelector("#keywords");
+const years = document.querySelector("#year");
+const themes = document.querySelector("#topic");
+for (const year of new Set(papers.map(p => p.year))) years.add(new Option(year, year));
+for (const topic of topics) themes.add(new Option(topic, topic));
+function filterPapers() {
+  const words = search.value.toLowerCase().trim().split(/\s+/);
+  const matches = papers.filter(p => (!years.value || years.value === p.year)
+    && (!themes.value || p.topics.includes(themes.value)) && words.every(w => p.text.includes(w)));
+  document.querySelector("#paper-list").replaceChildren(...matches.map(paperCard));
+  document.querySelector("#results").textContent = matches.length
+    ? matches.length + " of " + papers.length + " publications"
+    : "No publications found. Try another keyword or reset the filters.";
+}
+document.querySelector(".filters").addEventListener("input", filterPapers);
+document.querySelector("#clear").addEventListener("click", () => {
+  search.value = years.value = themes.value = "";
+  filterPapers();
+  search.focus();
+});
+document.querySelector("#recent-list").append(...papers.slice(0, 3).map(paperCard));
+document.querySelector("#latest .text-link").textContent = "Browse all " + papers.length + " publications →";
+
+// Preserve existing links to individual research themes, projects and workflow steps.
+const views = document.querySelectorAll("[data-view]");
+document.addEventListener("click", event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+    event.preventDefault();
+    route();
+  }
+});
+function route() {
+  const id = location.hash.slice(1) || "top";
+  const target = document.getElementById(id) || document.querySelector("#top");
+  const active = target.closest("[data-view]") || document.querySelector("#home");
+  if (viewer.open) viewer.close();
+  views.forEach(view => { view.hidden = view !== active; });
+  if (active.id === "publications" && !document.querySelector("#results").textContent) filterPapers();
+  if (target.matches(".research-island")) target.open = true;
+  if (id === "experience") document.querySelector(".timeline").open = true;
+  if (id === "nic-excellence-project") target.querySelector("details").open = true;
+  for (const video of document.querySelectorAll(".research-island[open] video")) {
+    if (active.id === "research") video.play().catch(() => {});
+    else video.pause();
+  }
+  const pageTitle = {research: "Research", work: "Projects & honors", publications: "Publications"}[active.id];
+  document.title = pageTitle ? pageTitle + " | Cheng Chi" : "Cheng Chi | Computational scientist";
+  const link = active.id === "research" || active.id === "work" ? "research" :
+    ["journey", "experience"].includes(id) ? "journey" : id;
+  nav.querySelectorAll("a").forEach(a => {
+    if (a.hash === "#" + link) a.setAttribute("aria-current", "location");
+    else a.removeAttribute("aria-current");
+  });
+  const destination = ["research", "projects", "top", "main", "publications"].includes(id) ? active : target;
+  if (location.hash) {
+    destination.scrollIntoView({behavior: "instant"});
+    if (!destination.matches("details, li")) {
+      destination.setAttribute("tabindex", "-1");
+      destination.focus({ preventScroll: true });
+    }
+  }
+  window.dispatchEvent(new Event("resize"));
+}
+window.addEventListener("hashchange", route);
+route();

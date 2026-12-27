@@ -81,8 +81,8 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=68" />
-    <script src="script.js?v=73" defer></script>
+    <link rel="stylesheet" href="styles.css?v=69" />
+    <script src="script.js?v=74" defer></script>
   </head>
   <body>
     <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -198,53 +198,237 @@
     <header class="masthead site-header" data-header>
       <div class="masthead__inner-wrap">
         <a class="site-title" href="#top" aria-label="Cheng Chi home">
-          Cheng Chi
+          <svg width="48" height="42" viewBox="0 0 52 42" fill="none" stroke-width="4" aria-hidden="true">
+            <path d="M31 9A16 16 0 1 0 31 33" stroke="currentColor"/>
+            <path d="M47 9A16 16 0 1 0 47 33" stroke="#c85a31"/>
+          </svg> Cheng Chi
         </a>
-
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
-          <span class="nav-toggle-line"></span>
-          <span class="nav-toggle-line"></span>
-          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span>
           <span class="visually-hidden">Menu</span>
         </button>
-
-        <nav class="greedy-nav site-nav" id="site-nav" data-nav>
-          <a href="#experience">Experience</a>
-          <a href="#research">Research</a>
-          <a href="#theme-publications">Papers</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#top">About</a><a href="#journey">Journey</a><a href="#research">Research</a>
+          <a href="#publications">Publications</a><a href="#teaching">Teaching</a>
+          <a href="#contact" class="contact-nav">Contact <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
+    <main id="main">
+      <div id="home" data-view>
+        <section class="intro" id="top" aria-labelledby="name">
+          <div class="wrap hero-grid">
+            <div class="welcome">
+              <p class="eyebrow">Computational scientist</p>
+              <h1 id="name">Cheng Chi<span class="han" lang="zh">池成</span></h1>
+              <p class="role">Group Leader at <a href="https://www.ovgu.de/en/">Otto von Guericke University Magdeburg</a></p>
+              <p class="bio">I study how flames move, change shape, and sometimes go out. I use direct numerical simulation and scientific AI to understand why, with the goal of making energy and propulsion systems cleaner.</p>
+              <div class="profile-actions">
+                <a class="solid" href="assets/Cheng-Chi-CV.pdf?v=restored-20260811" download="Cheng-Chi-CV.pdf">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download CV</a>
+                <a href="https://scholar.google.com/citations?hl=en&amp;user=B3WmPUEAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
+                <a href="https://orcid.org/0000-0002-8512-8876">ORCID <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <figure class="portrait">
+              <img src="assets/profile-cheng.jpg" width="509" height="688" fetchpriority="high" alt="Cheng Chi on a city street">
+              <figcaption><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Based in Magdeburg, Germany</figcaption>
+            </figure>
+          </div>
+        </section>
 
-    <main class="page-layout" id="main">
-      <aside class="sidebar sticky" id="top" aria-label="Author profile">
-        <div class="author__avatar">
-          <img src="assets/profile-cheng-avatar-eye23.jpg?v=restored-20260811" alt="Portrait of Dr.-Ing. Cheng Chi" />
+        <section id="journey" class="band">
+          <div class="wrap">
+            <div class="atlas">
+              <div>
+                <p class="eyebrow">Five cities</p>
+                <h2 class="display">My journey</h2>
+                <p class="story">I started studying engineering in Wuhan. Since then, my work has taken me to the Red Sea, the banks of the Elbe, and research groups in France and Japan.</p>
+                <div id="stop" aria-live="polite"></div>
+                <div class="steps"><button aria-label="Previous city" data-step="-1">←</button><span id="position"></span><button aria-label="Next city" data-step="1">→</button></div>
+              </div>
+              <div class="map" role="group" aria-label="Select a city to explore my journey">
+                <svg viewBox="0 0 800 360" aria-hidden="true"><path d="M604 204 Q445 75 266 243 Q151 228 143 107 Q83 106 96 146 Q355 -84 701 184"/></svg>
+              </div>
+            </div>
+            <details class="timeline"><summary>Education &amp; research experience</summary>
+              <section class="page__content profile-summary" id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title" class="archive__subtitle">Education and Research Experience</h2>
+          <div class="profile-timeline-grid">
+            <section class="profile-timeline" aria-labelledby="research-experience-title">
+              <p class="taxonomy-card__label" id="research-experience-title">Research experience</p>
+              <ol class="profile-timeline__list">
+                <li>
+                  <span class="profile-timeline__date">2021-present</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos">
+                      <a class="profile-timeline__logo-link" href="https://www.ovgu.de/en/" target="_blank" rel="noopener noreferrer" aria-label="Otto von Guericke University Magdeburg website">
+                        <img class="profile-timeline__logo" src="assets/logo-ovgu.svg" alt="Otto von Guericke University Magdeburg logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>Group Leader</h3>
+                      <p>Otto von Guericke University Magdeburg, Germany.</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <span class="profile-timeline__date">2026</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos">
+                      <a class="profile-timeline__logo-link" href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer" aria-label="Kyoto University website">
+                        <img class="profile-timeline__logo" src="assets/logo-kyoto.svg" alt="Kyoto University logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>Visiting Scholar</h3>
+                      <p>Kyoto University, Japan. Host: Prof. Ryoichi Kurose.</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <span class="profile-timeline__date">2024</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos">
+                      <a class="profile-timeline__logo-link" href="https://cerfacs.fr/en/" target="_blank" rel="noopener noreferrer" aria-label="CERFACS website">
+                        <img class="profile-timeline__logo" src="assets/logo-cerfacs.png" alt="CERFACS logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>Visiting Research Scientist</h3>
+                      <p>CERFACS, France. Host: Prof. Bénédicte Cuenot.</p>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="profile-timeline" aria-labelledby="education-title">
+              <p class="taxonomy-card__label" id="education-title">Education</p>
+              <ol class="profile-timeline__list">
+                <li>
+                  <span class="profile-timeline__date">2015-2021</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos profile-timeline__logos--pair">
+                      <a class="profile-timeline__logo-link" href="https://www.mpi-magdeburg.mpg.de/" target="_blank" rel="noopener noreferrer" aria-label="Max Planck Institute for Dynamics of Complex Technical Systems website">
+                        <img class="profile-timeline__logo" src="assets/logo-max-planck.svg" alt="Max Planck Institute logo" loading="lazy">
+                      </a>
+                      <a class="profile-timeline__logo-link" href="https://www.ovgu.de/en/" target="_blank" rel="noopener noreferrer" aria-label="Otto von Guericke University Magdeburg website">
+                        <img class="profile-timeline__logo" src="assets/logo-ovgu.svg" alt="Otto von Guericke University Magdeburg logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>Ph.D. / Dr.-Ing.</h3>
+                      <p>Max Planck Institute for Dynamics of Complex Technical Systems, Germany.</p>
+                      <p>Otto von Guericke University Magdeburg, Germany.</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <span class="profile-timeline__date">2013-2015</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos">
+                      <a class="profile-timeline__logo-link" href="https://www.kaust.edu.sa/" target="_blank" rel="noopener noreferrer" aria-label="King Abdullah University of Science and Technology website">
+                        <img class="profile-timeline__logo profile-timeline__logo--compact" src="assets/logo-kaust.svg" alt="King Abdullah University of Science and Technology logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>M.Sc.</h3>
+                      <p>King Abdullah University of Science and Technology, Saudi Arabia.</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <span class="profile-timeline__date">2009-2013</span>
+                  <div class="profile-timeline__entry">
+                    <div class="profile-timeline__logos">
+                      <a class="profile-timeline__logo-link" href="https://english.hust.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Huazhong University of Science and Technology website">
+                        <img class="profile-timeline__logo profile-timeline__logo--seal" src="assets/logo-hust.png" alt="Huazhong University of Science and Technology logo" loading="lazy">
+                      </a>
+                    </div>
+                    <div>
+                      <h3>B.Eng.</h3>
+                      <p>Huazhong University of Science and Technology, China.</p>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </section>
+          </div>
+        </section>
+
+        
+            </details>
+          </div>
+        </section>
+
+        <section class="wrap panel" id="perspective">
+          <p class="eyebrow">How I work</p>
+          <h2 class="display">What makes a flame go out?</h2>
+          <p class="story wide">A flame can survive one gust of turbulence and go out in the next. I want to know how much of that difference comes from what happened to the flame a moment earlier. I use simulations to follow that history, then build models that can remember it.</p>
+          <div class="studies">
+            <a href="#theme-wall-flame"><img src="assets/reactchannel-flame-wall.webp" loading="lazy" alt="Simulated turbulent flame near a wall"><span>Flames near walls ↗</span></a>
+            <a href="#theme-flow"><img src="assets/high-ka-movies/highka-lowre.webp" loading="lazy" alt="Simulated turbulent premixed flame"><span>Flames in turbulence ↗</span></a>
+            <a href="#theme-interphase"><img src="assets/interphase-vorticity-poster.jpg" loading="lazy" alt="A particle wake visualized by vorticity"><span>Heat and mass transfer ↗</span></a>
+          </div>
+          <div class="links"><a href="#research">Explore my research →</a><a href="#projects">Projects &amp; funding →</a></div>
+        </section>
+
+        <section class="band" id="latest">
+          <div class="wrap"><p class="eyebrow">Recent work</p><h2 class="display">Latest publications</h2>
+            <div id="recent-list" class="paper-list"></div>
+            <a class="text-link" href="#publications">Browse all publications →</a>
+          </div>
+        </section>
+        <section class="wrap panel teaching" id="teaching">
+          <div><p class="eyebrow">In the classroom</p><h2 class="display">Teaching</h2>
+          <p class="story">At Magdeburg, I teach the physics of fluid motion and the numerical methods we use to study it. The two subjects meet in a question that runs through my research, too. How can we tell whether a simulation captures the physics we care about?</p>
+          <a class="text-link" href="#projects">Projects, supervision &amp; honors →</a></div>
+          <div id="courses"></div>
+        </section>
+        <section class="band" id="places">
+          <div class="wrap">
+            <p class="eyebrow">Collaborations</p>
+            <h2 class="display">Life in science</h2>
+            <div class="places">
+              <figure>
+                <img loading="lazy" src="assets/magdeburg.webp" alt="Magdeburg Cathedral seen from across the Elbe">
+                <figcaption><h3>Magdeburg</h3>
+                  <p>I came here for my doctorate in 2015. Six years later, I began leading a group at Otto von Guericke University.</p>
+                  <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Magdeburg_Dom_Elbe.JPG">Vanellus</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small>
+                </figcaption>
+              </figure>
+              <figure>
+                <img loading="lazy" src="assets/toulouse.webp" alt="The Pont Neuf and the Garonne in Toulouse">
+                <figcaption><h3>Toulouse</h3>
+                  <p>Prof. Bénédicte Cuenot hosted my 2024 visit to CERFACS. Our <a href="https://doi.org/10.1017/jfm.2026.11189">paper with Dominique Thévenin</a> explores how a flame changes as it approaches a wall.</p>
+                  <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_Garonne_et_Pont_neuf.jpg">Frédéric Neupont</a> · CC0</small>
+                </figcaption>
+              </figure>
+              <figure>
+                <img loading="lazy" src="assets/kyoto.webp" alt="Kyoto University’s main gate and clock tower">
+                <figcaption><h3>Kyoto</h3>
+                  <p>In 2026 I visited Kyoto University, hosted by Prof. Ryoichi Kurose. One question we’ve studied together is how <a href="https://doi.org/10.1016/j.ijhydene.2026.158848">lean hydrogen flames spread</a> in turbulence.</p>
+                  <small>Photo by <a href="https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%A6_%E6%AD%A3%E9%96%80.jpg">Mont Blank rich</a> · CC0</small>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="publications" class="wrap panel" data-view hidden>
+        <p class="eyebrow">Research archive</p><h1 class="display">Publications</h1>
+        <div class="filters">
+          <input id="keywords" type="search" placeholder="Search by title, author or journal" aria-label="Search by title, author or journal">
+          <select id="year" aria-label="Publication year"><option value="">All years</option></select>
+          <select id="topic" aria-label="Research theme"><option value="">All themes</option></select>
+          <button type="button" id="clear">Reset</button>
         </div>
-
-        <div class="author__content">
-          <h2 class="author__name">Cheng Chi</h2>
-          <p class="author__bio">
-            Dr.-Ing. Researcher combining direct numerical simulations and physics-based AI
-            for sustainable energy and propulsion.
-          </p>
-        </div>
-
-        <ul class="author__urls">
-          <li><strong>Affiliation</strong><span>Otto von Guericke University Magdeburg</span></li>
-          <li><a href="mailto:cheng.chi@ovgu.de">cheng.chi@ovgu.de</a></li>
-          <li><a href="assets/Cheng-Chi-CV.pdf?v=restored-20260811">Download CV</a></li>
-          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=B3WmPUEAAAAJ">Google Scholar</a></li>
-          <li><a href="https://orcid.org/0000-0002-8512-8876">ORCID</a></li>
-          <li><a href="https://www.researchgate.net/profile/Cheng-Chi-20">ResearchGate</a></li>
-        </ul>
-      </aside>
-
-      <article class="page archive">
+        <p id="results" role="status"></p><div id="paper-list" class="paper-list"></div>
+      </section>
+      <article class="page archive wrap panel" id="research" data-view>
         <header class="page__header">
-          <p class="page__meta">Research profile</p>
+          <p class="eyebrow">Research</p><div class="links"><a href="#theme-publications">Research themes ↓</a><a href="#projects">Projects &amp; funding →</a></div>
           <h1 class="page__title">
             An intelligent solution to
             <button
@@ -395,112 +579,7 @@
           </ol>
         </header>
 
-        <section class="page__content profile-summary" id="experience" aria-labelledby="experience-title">
-          <h2 id="experience-title" class="archive__subtitle">Education and Research Experience</h2>
-          <div class="profile-timeline-grid">
-            <section class="profile-timeline" aria-labelledby="research-experience-title">
-              <p class="taxonomy-card__label" id="research-experience-title">Research experience</p>
-              <ol class="profile-timeline__list">
-                <li>
-                  <span class="profile-timeline__date">2021-present</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos">
-                      <a class="profile-timeline__logo-link" href="https://www.ovgu.de/en/" target="_blank" rel="noopener noreferrer" aria-label="Otto von Guericke University Magdeburg website">
-                        <img class="profile-timeline__logo" src="assets/logo-ovgu.svg" alt="Otto von Guericke University Magdeburg logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>Group Leader</h3>
-                      <p>Otto von Guericke University Magdeburg, Germany.</p>
-                    </div>
-                  </div>
-                </li>
-                <li>
-                  <span class="profile-timeline__date">2026</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos">
-                      <a class="profile-timeline__logo-link" href="https://www.kyoto-u.ac.jp/en" target="_blank" rel="noopener noreferrer" aria-label="Kyoto University website">
-                        <img class="profile-timeline__logo" src="assets/logo-kyoto.svg" alt="Kyoto University logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>Visiting Scholar</h3>
-                      <p>Kyoto University, Japan. Host: Prof. Ryoichi Kurose.</p>
-                    </div>
-                  </div>
-                </li>
-                <li>
-                  <span class="profile-timeline__date">2024</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos">
-                      <a class="profile-timeline__logo-link" href="https://cerfacs.fr/en/" target="_blank" rel="noopener noreferrer" aria-label="CERFACS website">
-                        <img class="profile-timeline__logo" src="assets/logo-cerfacs.png" alt="CERFACS logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>Visiting Research Scientist</h3>
-                      <p>CERFACS, France. Host: Prof. Bénédicte Cuenot.</p>
-                    </div>
-                  </div>
-                </li>
-              </ol>
-            </section>
-
-            <section class="profile-timeline" aria-labelledby="education-title">
-              <p class="taxonomy-card__label" id="education-title">Education</p>
-              <ol class="profile-timeline__list">
-                <li>
-                  <span class="profile-timeline__date">2015-2021</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos profile-timeline__logos--pair">
-                      <a class="profile-timeline__logo-link" href="https://www.mpi-magdeburg.mpg.de/" target="_blank" rel="noopener noreferrer" aria-label="Max Planck Institute for Dynamics of Complex Technical Systems website">
-                        <img class="profile-timeline__logo" src="assets/logo-max-planck.svg" alt="Max Planck Institute logo" loading="lazy">
-                      </a>
-                      <a class="profile-timeline__logo-link" href="https://www.ovgu.de/en/" target="_blank" rel="noopener noreferrer" aria-label="Otto von Guericke University Magdeburg website">
-                        <img class="profile-timeline__logo" src="assets/logo-ovgu.svg" alt="Otto von Guericke University Magdeburg logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>Ph.D. / Dr.-Ing.</h3>
-                      <p>Max Planck Institute for Dynamics of Complex Technical Systems, Germany.</p>
-                      <p>Otto von Guericke University Magdeburg, Germany.</p>
-                    </div>
-                  </div>
-                </li>
-                <li>
-                  <span class="profile-timeline__date">2013-2015</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos">
-                      <a class="profile-timeline__logo-link" href="https://www.kaust.edu.sa/" target="_blank" rel="noopener noreferrer" aria-label="King Abdullah University of Science and Technology website">
-                        <img class="profile-timeline__logo profile-timeline__logo--compact" src="assets/logo-kaust.svg" alt="King Abdullah University of Science and Technology logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>M.Sc.</h3>
-                      <p>King Abdullah University of Science and Technology, Saudi Arabia.</p>
-                    </div>
-                  </div>
-                </li>
-                <li>
-                  <span class="profile-timeline__date">2009-2013</span>
-                  <div class="profile-timeline__entry">
-                    <div class="profile-timeline__logos">
-                      <a class="profile-timeline__logo-link" href="https://english.hust.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Huazhong University of Science and Technology website">
-                        <img class="profile-timeline__logo profile-timeline__logo--seal" src="assets/logo-hust.png" alt="Huazhong University of Science and Technology logo" loading="lazy">
-                      </a>
-                    </div>
-                    <div>
-                      <h3>B.Eng.</h3>
-                      <p>Huazhong University of Science and Technology, China.</p>
-                    </div>
-                  </div>
-                </li>
-              </ol>
-            </section>
-          </div>
-        </section>
-
-        <section class="page__content" id="research" aria-labelledby="research-title">
+        <section class="page__content" id="themes" aria-labelledby="research-title">
           <h2 id="research-title" class="archive__subtitle">Research themes</h2>
 
           <div class="research-map" aria-label="Structured research themes">
@@ -845,8 +924,12 @@
             </section>
           </div>
         </section>
+                <div class="links"><a href="#publications">All publications →</a><a href="#projects">Projects &amp; funding →</a></div>
+      </article>
+      <article class="page archive wrap panel" data-view id="work">
+        <p class="eyebrow">Academic activities</p>
         <section class="page__content" id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title" class="archive__subtitle">Projects, teaching, and recognition</h2>
+          <h1 id="projects-title" class="display">Projects, teaching &amp; recognition</h1>
           <div class="archive-grid">
             <article class="funding-card">
               <p class="page__meta">Funding</p>
@@ -1065,21 +1148,24 @@
           </div>
         </section>
 
-        <section class="page__content" id="contact" aria-labelledby="contact-title">
-          <h2 id="contact-title" class="archive__subtitle">Contact</h2>
+        </article>
+      <section class="band" id="contact" aria-labelledby="contact-title">
+          <div class="wrap"><p class="eyebrow">Contact</p><h2 class="display" id="contact-title">Let’s connect</h2>
+          <p>Dr.-Ing. Cheng Chi · Otto von Guericke University Magdeburg, Germany</p>
           <p class="contact-line">
             <a href="mailto:cheng.chi@ovgu.de">cheng.chi@ovgu.de</a>
             <span>/</span>
             <a href="https://www.lss.ovgu.de">LSS OVGU</a>
             <span>/</span>
             <a href="https://scholar.google.com/citations?hl=en&amp;user=B3WmPUEAAAAJ">Google Scholar</a>
-          </p>
-        </section>
-      </article>
+            <span>/</span><a href="https://orcid.org/0000-0002-8512-8876">ORCID</a>
+            <span>/</span><a href="https://www.researchgate.net/profile/Cheng-Chi-20">ResearchGate</a>
+          </p></div>
+      </section>
     </main>
 
     <footer class="page__footer">
-      <p>c 2026 Cheng Chi. Static research profile inspired by Academic Pages.</p>
+      <p>© 2026 Cheng Chi</p>
       <a href="#top">Back to top</a>
     </footer>
 
