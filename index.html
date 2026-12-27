@@ -81,8 +81,8 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=69" />
-    <script src="script.js?v=74" defer></script>
+    <link rel="stylesheet" href="styles.css?v=70" />
+    <script src="script.js?v=75" defer></script>
   </head>
   <body>
     <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -367,9 +367,24 @@
           <h2 class="display" style="text-wrap: balance">How can we understand and predict complex reactive flows?</h2>
           <p class="story wide">Reactive flows emerge from the intricate interplay of fluid motion, chemical reactions, and transport processes across multiple scales. I combine high-fidelity numerical simulations and scientific AI to uncover fundamental physical mechanisms, understand emergent phenomena, and develop predictive models for complex reacting systems.</p>
           <div class="studies">
-            <a href="#theme-wall-flame"><img src="assets/reactchannel-flame-wall.webp" loading="lazy" alt="Simulated turbulent flame near a wall"><span>Flames near walls ↗</span></a>
-            <a href="#theme-flow"><img src="assets/high-ka-movies/highka-lowre.webp" loading="lazy" alt="Simulated turbulent premixed flame"><span>Flames in turbulence ↗</span></a>
-            <a href="#theme-interphase"><img src="assets/interphase-vorticity-poster.jpg" loading="lazy" alt="A particle wake visualized by vorticity"><span>Heat and mass transfer ↗</span></a>
+            <figure>
+              <div class="simulation">
+                <video src="assets/flame-wall.mp4" aria-label="Flames near walls" controls muted loop playsinline preload="metadata"></video>
+              </div>
+              <figcaption><a href="#theme-wall-flame">Flames near walls ↗</a>Watch how turbulence shapes the flame near the channel walls.</figcaption>
+            </figure>
+            <figure>
+              <div class="simulation">
+                <video src="assets/flame-pair.mp4" aria-label="Flames in turbulence" controls muted loop playsinline preload="metadata"></video>
+              </div>
+              <figcaption><a href="#theme-flow">Flames in turbulence ↗</a>High (blue) and low (red) Karlovitz numbers at low Reynolds number. Both clips are scaled to the same playback duration.</figcaption>
+            </figure>
+            <figure>
+              <div class="simulation">
+                <video src="assets/interphase-vorticity.mp4" aria-label="Heat and mass transfer" controls muted loop playsinline preload="metadata"></video>
+              </div>
+              <figcaption><a href="#theme-interphase">Heat and mass transfer ↗</a>Vorticity reveals the wake that forms behind a particle.</figcaption>
+            </figure>
           </div>
           <div class="links"><a href="#research">Explore my research →</a><a href="#projects">Projects &amp; funding →</a></div>
         </section>
