@@ -1137,59 +1137,30 @@ window.addEventListener("hashchange", route);
 route();
 
 document.querySelectorAll(".simulation video").forEach(video => {
-  const box = video.parentElement;
+  let shouldPlay = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const play = () => video.play().catch(() => {});
+  video.tabIndex = 0;
+  video.setAttribute("role", "button");
   const title = video.getAttribute("aria-label");
-  const bar = document.createElement("div");
-  bar.className = "movie-controls";
-  bar.innerHTML = '<button type="button"></button><input type="range" min="0" max="1000" value="0"><button type="button"></button>';
-  const [toggle, expand] = bar.querySelectorAll("button");
-  const seek = bar.querySelector("input");
-  seek.setAttribute("aria-label", "Seek in " + title);
-  function icon(button, label, path) {
-    button.title = label;
-    button.setAttribute("aria-label", label + " " + title);
-    button.innerHTML = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="' + path + '"/></svg>';
-  }
-  function update() {
-    if (video.paused) icon(toggle, "Play", "M5 3L21 12L5 21Z");
-    else icon(toggle, "Pause", "M5 3H10V21H5ZM14 3H19V21H14Z");
-  }
-  function screenIcon() {
-    if (document.fullscreenElement === box) icon(expand, "Exit fullscreen", "M8 2H10V10H2V8H8ZM14 2H16V8H22V10H14ZM2 14H10V22H8V16H2ZM14 14H22V16H16V22H14Z");
-    else icon(expand, "Fullscreen", "M2 2H10V4H4V10H2ZM14 2H22V10H20V4H14ZM2 14H4V20H10V22H2ZM20 14H22V22H14V20H20Z");
-  }
-  if (!document.fullscreenEnabled && !video.webkitEnterFullscreen) return;
-  screenIcon();
-  document.addEventListener("fullscreenchange", screenIcon);
-  expand.onclick = () => {
-    if (document.fullscreenElement === box) document.exitFullscreen();
-    else if (document.fullscreenEnabled) box.requestFullscreen();
-    else video.webkitEnterFullscreen();
-  };
-  let auto = !matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const play = () => video.play().catch(update);
-  toggle.onclick = video.onclick = () => {
-    auto = video.paused;
-    if (auto) play();
+  const label = () => video.setAttribute("aria-label", (video.paused ? "Play " : "Pause ") + title);
+  label();
+  video.addEventListener("play", label);
+  video.addEventListener("pause", label);
+  video.onclick = () => {
+    shouldPlay = video.paused;
+    if (shouldPlay) play();
     else video.pause();
   };
-  video.addEventListener("play", update);
-  video.addEventListener("pause", update);
-  video.addEventListener("timeupdate", () => {
-    if (video.duration) seek.value = 1000 * video.currentTime / video.duration;
-  });
-  seek.oninput = () => {
-    auto = false;
-    video.pause();
-    if (video.duration) video.currentTime = Math.min(video.duration - .01, seek.value * video.duration / 1000);
+  video.onkeydown = event => {
+    if (event.key === " " || event.key === "Enter") {
+      event.preventDefault();
+      if (!event.repeat) video.click();
+    }
   };
-  update();
-  video.controls = false;
-  box.append(bar);
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) video.pause();
-      else if (auto) play();
+      else if (shouldPlay) play();
     }, {threshold:0.15}).observe(video);
-  }
+  } else if (shouldPlay) play();
 });
