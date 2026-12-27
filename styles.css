@@ -2185,7 +2185,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #d
 .profile-actions .solid:hover {background:#22526a}
 .profile-actions svg,.portrait svg {width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .portrait {width:min(90%,395px);margin:0 auto}
-.portrait img {width:100%;height:auto;aspect-ratio: .91;object-fit:cover;object-position:50% 36%;border-radius:49% 49% 4px 4px / 44% 44% 4px 4px}
+.portrait img {width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:50% 30%;border-radius:0}
 .portrait figcaption {display:flex;gap:7px;align-items:center;justify-content:center;position:absolute;bottom:0;transform:translateY(100%);width:100%;font-size:13px;color:#405464;padding-top:12px}
 .portrait svg {color:var(--copper);width:16px}
 .band,.panel {padding-block:clamp(56px,6vw,90px)}
