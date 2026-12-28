@@ -324,7 +324,7 @@ function initializeResearchIslands() {
 initializeResearchIslands();
 
 const publicationItems = document.querySelectorAll(".theme-papers .archive__item");
-const paperFigureAssetVersion = "20261226";
+const paperFigureAssetVersion = "20261228";
 const paperFigureSources = Array.from(
   { length: 48 },
   (_, index) =>
@@ -872,7 +872,9 @@ function makePaperSchematic(item, index) {
     figure.className = "paper-schematic paper-schematic--image";
     image.className = "paper-schematic__image";
     image.src = paperFigureSource;
-    image.alt = `Figure from the paper: ${title}`;
+    image.alt = publicationIndex === 43
+      ? "Figure 3. Time evolution of three-dimensional flame kernels in cases A–D, colored by heat release rate."
+      : `Figure from the paper: ${title}`;
     image.loading = "lazy";
     image.decoding = "async";
 
@@ -885,7 +887,7 @@ function makePaperSchematic(item, index) {
       const number = publicationIndex + 1;
       viewerImage.src = thumbnailOnly.has(number)
         ? image.src
-        : `assets/paper-figures/full/paper-${String(number).padStart(2, "0")}.webp`;
+        : `assets/paper-figures/full/paper-${String(number).padStart(2, "0")}.webp?v=${paperFigureAssetVersion}`;
       viewerImage.alt = image.alt;
       viewer.showModal();
       setFigureZoom(false);
